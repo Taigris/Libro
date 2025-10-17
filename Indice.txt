@@ -4,5 +4,8 @@ En este capítulo veremos una breve introducción a Git
 Capítulo 2: Flujo de trabajo básico
 En este capítulo veremos como funciona el flujo de trabajo
 
-Capítulo 3:Repositorios remotos
+Capítulo 3: Gestión de ramas
+En este capítulo hablaremos sobre la gestión de las ramas
+
+Capítulo 4: Repositorios remotos
 En este capítulo hablaremos sobre los repositorios remotos
